@@ -1,0 +1,6 @@
+ {
+    "id": "CPU",
+    "name": "Procesamiento",
+    "color": "#E85D75",
+    "description": "Componentes encargados de procesar instrucciones y realizar cálculos."
+  }
