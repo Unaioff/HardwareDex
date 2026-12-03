@@ -281,8 +281,14 @@ body {
 .item.selected {
     background: var(--surface-light);
     z-index: 2;
+    border: 2px solid var(--primary);
+    box-shadow: 5px 5px 10px black;
 }
 
+
+.item:hover {
+    background-color: var(--surface-light);
+}
 
 
 
@@ -303,24 +309,58 @@ body {
 
 }
 
+
+
 .type_cpu {
     color: #76BDFF;
     background: #245B9235;
 }
 
 
-.item:hover {
-    background-color: var(--surface-light);
+
+.type_mem {
+    color: #6FE4B0;
+    background: #168C5C30;
 }
 
-
-.ItemList::-webkit-scrollbar-thumb {
-    background: #888;
-    border-radius: 10px;
+.type_sto {
+    color: #C49AFF;
+    background: #7252A630;
 }
 
-.ItemList::-webkit-scrollbar-track {
-    background: #eee;
+.type_pwr {
+    color: #FFBB70;
+    background: #C47A2730;
+}
+
+.type_clg {
+    color: #FF858E;
+    background: #B64D5930;
+}
+
+.type_net {
+    color: #77D8FF;
+    background: #397DAD30;
+}
+
+.type_ext {
+    color: #B4D77D;
+    background: #657B4230;
+}
+
+.type_io {
+    color: #E5A5D7;
+    background: #A05D9130;
+}
+
+.type_con {
+    color: #B9C9DB;
+    background: #59677950;
+}
+
+.type_dis {
+    color: #FFD77D;
+    background: #9B773530;
 }
 
 
