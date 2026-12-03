@@ -1,46 +1,145 @@
-const lista = document.querySelector(".ItemList");
-const items = document.querySelectorAll(".item");
 
-function actualizarTamanos() {
+const list = document.querySelector(".ItemList");
+const items = [...list.querySelectorAll(".item")];
 
-    const centroLista =
-        lista.getBoundingClientRect().top + lista.clientHeight / 2;
+let activeIndex = Math.max(
+    0,
+    items.findIndex(item => item.classList.contains("selected"))
+);
 
-    items.forEach(item => {
+let lastWheelStep = 0;
+let wheelRemainder = 0;
 
-        const rect = item.getBoundingClientRect();
-        const centroItem = rect.top + rect.height / 2;
+// Centrar un elemento dentro del contenedor
+function centerItem(item, behavior = "smooth") {
+    const listRect = list.getBoundingClientRect();
+    const itemRect = item.getBoundingClientRect();
 
-        const distancia = Math.abs(centroLista - centroItem);
+    const itemCenter =
+        itemRect.top -
+        listRect.top +
+        list.scrollTop +
+        itemRect.height / 2;
 
-        // Escala progresiva
-        const escala = Math.max(
-            0.75,
-            1 - distancia / 400
-        );
+    const target = itemCenter - list.clientHeight / 2;
 
-        item.style.transform = `scale(${escala})`;
-        item.style.opacity = Math.max(0.4, escala / 1.2);
-        item.style.zIndex = Math.floor(escala * 10);
-
+    list.scrollTo({
+        top: Math.max(0, target),
+        behavior
     });
 }
 
-// Al pulsar un elemento, llevarlo al centro
+// Seleccionar elemento
+
+function selectItem(item, shouldCenter = true) {
+
+    activeIndex = items.indexOf(item);
+
+    items.forEach(element => {
+        const selected = element === item;
+
+        element.classList.toggle("selected", selected);
+
+        element.setAttribute(
+            "aria-pressed",
+            selected ? "true" : "false"
+        );
+    });
+
+    // Actualizar tamaños de todos los elementos
+    updateItemScales();
+
+    if (shouldCenter) {
+        requestAnimationFrame(() => {
+            centerItem(item);
+        });
+    }
+}
+
+
+// Click para seleccionar
 items.forEach(item => {
 
+    item.setAttribute(
+        "aria-pressed",
+        item.classList.contains("selected") ? "true" : "false"
+    );
+
     item.addEventListener("click", () => {
-
-        item.scrollIntoView({
-            behavior: "smooth",
-            block: "center"
-        });
-
+        selectItem(item);
     });
 
 });
 
-// Actualizar al hacer scroll
-lista.addEventListener("scroll", actualizarTamanos);
+// Navegación con la rueda del ratón
+list.addEventListener("wheel", event => {
 
-actualizarTamanos();
+    if (items.length < 2) return;
+
+    event.preventDefault();
+
+    const delta =
+        Math.abs(event.deltaY) >= Math.abs(event.deltaX)
+            ? event.deltaY
+            : event.deltaX;
+
+    wheelRemainder += delta;
+
+    const threshold = 12;
+    const now = performance.now();
+
+    if (
+        Math.abs(wheelRemainder) < threshold ||
+        now - lastWheelStep < 65
+    ) return;
+
+    const direction = wheelRemainder > 0 ? 1 : -1;
+
+    wheelRemainder = 0;
+    lastWheelStep = now;
+
+    const nextIndex = Math.max(
+        0,
+        Math.min(items.length - 1, activeIndex + direction)
+    );
+
+    if (nextIndex !== activeIndex) {
+        selectItem(items[nextIndex]);
+    }
+
+}, { passive: false });
+
+// Selección y centrado inicial
+if (items.length > 0) {
+
+    selectItem(items[activeIndex], false);
+
+    requestAnimationFrame(() => {
+        centerItem(items[activeIndex], "auto");
+    });
+
+}
+
+
+function updateItemScales() {
+
+    items.forEach((item, index) => {
+
+        const distance = Math.abs(index - activeIndex);
+
+        // Escala según la distancia al seleccionado
+        const scale = Math.max(
+            0.8 ,
+            1.2 - distance * 0.2
+        );
+
+        item.style.transform = `scale(${scale})`;
+
+        item.style.opacity = Math.max(
+            0.45,
+            1 - distance * 0.12
+        );
+
+    });
+
+}

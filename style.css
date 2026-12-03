@@ -225,49 +225,69 @@ body {
 
 
 
+
+
+
+
+
+
 .ItemList {
     width: 500px;
     max-height: 950px;
 
     border: 1px solid var(--border);
-    padding: 10px;
+    padding: 60px;
 
     scrollbar-width: none;
-    scroll-behavior: smooth;
 
+    scroll-behavior: smooth;
+    scroll-padding-block: 0;
+
+    overflow-y: auto;
     overflow-x: hidden;
-    scroll-padding-block: 120px;
+
+    position: relative;
+    overflow-anchor: none;
 }
+
 
 
 .item {
     padding: 15px;
-    margin-bottom: 8px;
-    
+    margin-bottom: 30px;
+
     background-color: var(--surface);
     border: 1px solid var(--border);
 
     border-radius: 10px;
     cursor: pointer;
+
     display: flex;
     align-items: center;
     gap: 10px;
 
-
-    transition: transform 0.15s, opacity 0.1s;
     transform-origin: center;
 
+    transition:
+        transform 0.25s ease,
+        opacity 0.25s ease,
+        background-color 0.2s ease;
 
-    
+    position: relative;
+    pointer-events: auto;
 }
 
 
 .item.selected {
-    transform: scale(1.2);
-    background: #dceeff;
-    position: relative;
+    background: var(--surface-light);
     z-index: 2;
 }
+
+
+
+
+
+
 
 .type {
 
