@@ -1,0 +1,47 @@
+[
+  {
+    "id": "001",
+    "letter": "A",
+    "name": "ALU",
+    "fullName": "Arithmetic Logic Unit",
+    "image": "assets/images/components/alu.png",
+    "types": [
+      {
+        "label": "CPU · Procesamiento",
+        "class": "type_cpu"
+      }
+    ],
+    "description": "La ALU es un componente fundamental del procesador.",
+    "function": "Realiza operaciones aritméticas y lógicas."
+  },
+  {
+    "id": "002",
+    "letter": "T",
+    "name": "RAM",
+    "fullName": "Random Access Memory",
+    "image": "assets/images/components/ram.png",
+    "types": [
+      {
+        "label": "MEM · Memoria",
+        "class": "type_mem"
+      }
+    ],
+    "description": "La memoria RAM almacena temporalmente los datos.",
+    "function": "Permite acceder rápidamente a los datos que utiliza el procesador."
+  },
+  {
+    "id": "003",
+    "letter": "S",
+    "name": "SSD",
+    "fullName": "Solid State Drive",
+    "image": "assets/images/components/ssd.png",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ],
+    "description": "Unidad de almacenamiento basada en memoria flash.",
+    "function": "Almacena datos y programas de forma persistente."
+  }
+]
