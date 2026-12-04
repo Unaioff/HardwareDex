@@ -5,14 +5,14 @@
     "name": "ALU",
     "fullName": "Arithmetic Logic Unit",
     "image": "assets/images/components/alu.png",
+    "description": "Es una parte del procesador (CPU) encargada de realizar operaciones matemáticas y lógicas. Forma parte de la estructura interna de la CPU",
+    "function": "Sirve para realizar cálculos matemáticos, como sumas y restas, y operaciones lógicas, como comparaciones entre valores (mayor, menor o igual).",
     "types": [
       {
         "label": "CPU · Procesamiento",
         "class": "type_cpu"
       }
-    ],
-    "description": "La ALU es un componente fundamental del procesador.",
-    "function": "Realiza operaciones aritméticas y lógicas."
+    ]
   },
   {
     "id": "002",
@@ -20,29 +20,29 @@
     "name": "RAM",
     "fullName": "Random Access Memory",
     "image": "assets/images/components/ram.png",
+    "description": "es un tipo de memoria del ordenador que almacena temporalmente los datos y programas que se están utilizando en ese momento",
+    "function": "Permite que el procesador acceda rápidamente a la información necesaria para ejecutar programas y realizar tareas",
     "types": [
       {
         "label": "MEM · Memoria",
         "class": "type_mem"
       }
-    ],
-    "description": "La memoria RAM almacena temporalmente los datos.",
-    "function": "Permite acceder rápidamente a los datos que utiliza el procesador."
+    ]
   },
   {
     "id": "003",
     "letter": "S",
     "name": "SSD",
-    "fullName": "Solid State Drive",
+    "fullName": "Unidad de estado sólido",
     "image": "assets/images/components/ssd.png",
+    "description": "Dispositivo de almacenamiento que sirve para guardar de forma permanente los datos, programas y archivos del ordenador",
+    "function": "Su función principal es almacenar el sistema operativo, las aplicaciones y los archivos, incluso cuando el ordenador está apagado.\n\nA diferencia de los discos duros tradicionales (HDD), no tiene piezas móviles, por lo que es más rápido, silencioso y resistente.",
     "types": [
       {
         "label": "STO · Almacenamiento",
         "class": "type_sto"
       }
-    ],
-    "description": "Unidad de almacenamiento basada en memoria flash.",
-    "function": "Almacena datos y programas de forma persistente."
+    ]
   },
   {
     "id": "004",
@@ -50,6 +50,8 @@
     "name": "GPU",
     "fullName": "Unidad de Procesamiento Gráfico",
     "image": "assets/images/components/gpu.png",
+    "description": "Es un procesador especializado en procesar gráficos e imágenes. Puede estar integrada en el procesador o ser una tarjeta gráfica independiente.",
+    "function": "Sirve para procesar imágenes, vídeos, animaciones y gráficos en 3D. También ayuda a ejecutar videojuegos y programas que necesitan mucha potencia gráfica",
     "types": [
       {
         "label": "VIS · Gráficos",
@@ -59,8 +61,136 @@
         "label": "CPU · Procesamiento",
         "class": "type_cpu"
       }
-    ],
-    "description": "La GPU es el procesador especializado en gráficos y cálculo en paralelo.",
-    "function": "Procesa imágenes, vídeo y cálculos masivamente paralelos."
+    ]
+  },
+  {
+    "id": "005",
+    "letter": "B",
+    "name": "BIOS",
+    "fullName": "Sistema Básico de Entrada y Salida",
+    "image": "assets/images/components/bios.png",
+    "description": "Chip de memoria ROM (memoria de solo lectura) que se encuentra en las placas base",
+    "function": "Permite acceder y configurar el sistema informático desde su nivel más básico, comprobando que todos los componentes del ordenador funcionan correctamente cuando se enciende.",
+    "types": [
+      {
+        "label": "MEM · Memoria",
+        "class": "type_mem"
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "letter": "H",
+    "name": "HDD",
+    "fullName": "Disco duro",
+    "image": "assets/images/components/hdd.png",
+    "description": "Un dispositivo de almacenamiento que permite guardar de forma permanente los datos, programas, documentos, imágenes y archivos del ordenador.",
+    "function": "Funciona mediante discos magnéticos que giran y un cabezal que lee y escribe la información. \n\nA diferencia del SSD, tiene piezas móviles, por lo que suele ser más lento, pero ofrece una gran capacidad de almacenamiento a menor precio.",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "letter": "C",
+    "name": "Chasis",
+    "fullName": "Chasis/Caja",
+    "image": "assets/images/components/chasis.png",
+    "description": "Es la estructura que contiene y protege todos los componentes internos del ordenador",
+    "function": "Su función principal es mantener los componentes organizados y protegidos, además de facilitar la ventilación y evitar que se sobrecalienten.",
+    "types": []
+  },
+  {
+    "id": "008",
+    "letter": "P",
+    "name": "Pila CMOS",
+    "fullName": "Pila CMOS",
+    "image": "assets/images/components/cmos_battery.png",
+    "description": "Pequeña batería que se encuentra en la placa base del ordenador",
+    "function": "Su función es proporcionar energía para mantener la fecha, la hora y la configuración de la BIOS cuando el ordenador está apagado o desconectado de la corriente",
+    "types": [
+      {
+        "label": "PWR · Alimentación",
+        "class": "type_pwr"
+      }
+    ]
+  },
+  {
+    "id": "009",
+    "letter": "D",
+    "name": "DVD",
+    "fullName": "Disco Versatil Digital",
+    "image": "assets/images/components/dvd.png",
+    "description": "Disco óptico de laser rojo",
+    "function": "Sirve para almacenar información, como películas, música, juegos y archivos\n\nTiene más capacidad que un CD y se lee mediante un lector láser",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ]
+  },
+  {
+    "id": "010",
+    "letter": "B",
+    "name": "Blu-ray",
+    "fullName": "Blu-ray",
+    "image": "assets/images/components/blu-ray.png",
+    "description": "Es un disco óptico con mayor capacidad de almacenamiento que el CD y el DVD. Utiliza un láser azul para leer y escribir información",
+    "function": "Sirve para almacenar y reproducir películas en alta definición, videojuegos y archivos de gran tamaño.",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "letter": "C",
+    "name": "CD",
+    "fullName": "Disco Compacto",
+    "image": "assets/images/components/cd.png",
+    "description": "Es un disco óptico utilizado para almacenar información digital, como música, documentos y fotografías. Se lee mediante un láser",
+    "function": "Guardar y reproducir música, archivos y otros datos digitales",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ]
+  },
+  {
+    "id": "012",
+    "letter": "F",
+    "name": "Floppy Disk",
+    "fullName": "Disquete",
+    "image": "assets/images/components/floppy.png",
+    "description": "Es un dispositivo de almacenamiento portátil antiguo, formado por un disco magnético protegido por una carcasa de plástico",
+    "function": "Sirve para guardar, transportar y transferir archivos de un ordenador a otro.",
+    "types": [
+      {
+        "label": "STO · Almacenamiento",
+        "class": "type_sto"
+      }
+    ]
+  },
+  {
+    "id": "013",
+    "letter": "M",
+    "name": "Motherboard",
+    "fullName": "Placa Madre",
+    "image": "assets/images/components/motherboard",
+    "description": "Es la placa principal del ordenador, donde se conectan todos los componentes, como el procesador (CPU), la memoria RAM, la tarjeta gráfica y los dispositivos de almacenamiento.",
+    "function": "Sirve para conectar y permitir la comunicación entre todos los componentes del ordenador, distribuyendo también la energía necesaria para su funcionamiento.",
+    "types": [
+      {
+        "label": "CON · Conectividad",
+        "class": "type_con"
+      }
+    ]
   }
 ]
