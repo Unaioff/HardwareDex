@@ -123,22 +123,40 @@ if (items.length > 0) {
 
 function updateItemScales() {
 
+    const styles = getComputedStyle(document.documentElement);
+
+    const activeScale = parseFloat(
+        styles.getPropertyValue("--item-scale-active")
+    );
+
+    const normalScale = parseFloat(
+        styles.getPropertyValue("--item-scale-normal")
+    );
+
+    const minScale = parseFloat(
+        styles.getPropertyValue("--item-scale-min")
+    );
+
+    const minOpacity = parseFloat(
+        styles.getPropertyValue("--item-opacity-min")
+    );
+
     items.forEach((item, index) => {
 
         const distance = Math.abs(index - activeIndex);
 
-        // Escala según la distancia al seleccionado
         const scale = Math.max(
-            0.8 ,
-            1.2 - distance * 0.2
+            minScale,
+            activeScale - distance * (activeScale - normalScale)
+        );
+
+        const opacity = Math.max(
+            minOpacity,
+            1 - distance * 0.12
         );
 
         item.style.transform = `scale(${scale})`;
-
-        item.style.opacity = Math.max(
-            0.45,
-            1 - distance * 0.12
-        );
+        item.style.opacity = opacity;
 
     });
 

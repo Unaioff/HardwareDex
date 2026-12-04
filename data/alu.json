@@ -1,0 +1,30 @@
+{
+  "id": "001",
+  "letter": "A",
+  "name": "ALU",
+  "fullName": "Arithmetic Logic Unit",
+  "image": "assets/images/components/alu.png",
+  "types": [
+    {
+      "label": "CPU · Procesamiento",
+      "class": "type_cpu"
+    }
+  ],
+  "description": "La ALU (Arithmetic Logic Unit), o Unidad Aritmético-Lógica, es un componente fundamental del procesador encargado de realizar operaciones aritméticas y lógicas sobre datos binarios.",
+  "function": "Su función principal es ejecutar operaciones matemáticas, como sumas y restas, y operaciones lógicas, como AND, OR, NOT y XOR. También realiza comparaciones y otras operaciones necesarias para ejecutar las instrucciones de un programa.",
+  "properties": {
+    "component": "Unidad de procesamiento",
+    "location": "CPU",
+    "operations": [
+      "Suma",
+      "Resta",
+      "AND",
+      "OR",
+      "NOT",
+      "XOR",
+      "Comparaciones"
+    ],
+    "dependency": "Unidad de control",
+    "dataFormat": "Binario"
+  }
+}
