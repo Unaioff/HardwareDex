@@ -1,4 +1,3 @@
-
 const list = document.querySelector(".ItemList");
 
 let hardware = [];
@@ -47,6 +46,61 @@ async function loadHardware() {
 
 
 // ========================================
+// TIPOS (UNO O VARIOS POR ELEMENTO)
+// ========================================
+
+// Devuelve SIEMPRE un array de tipos { label, class }.
+// Compatible con el formato nuevo (types: [...]) y con el antiguo
+// (type: {...} o type: "texto"), para no romper datos existentes.
+function getTypes(component) {
+
+    let raw = component.types ?? component.type ?? [];
+
+    if (!Array.isArray(raw)) raw = [raw];
+
+    return raw
+        .filter(Boolean)
+        .map(type => {
+
+            if (typeof type === "string") {
+                return { label: type, class: "type_con" };
+            }
+
+            return {
+                label: type.label ?? "",
+                class: type.class ?? "type_con"
+            };
+
+        })
+        .filter(type => type.label);
+
+}
+
+// Crea el contenedor con una "etiqueta" por cada tipo.
+function createTypesElement(component, className = "itemTypes") {
+
+    const container = document.createElement("div");
+
+    container.className = className;
+
+    getTypes(component).forEach(type => {
+
+        const tag = document.createElement("span");
+
+        tag.classList.add("type", type.class);
+
+        tag.textContent = type.label;
+
+        container.appendChild(tag);
+
+    });
+
+    return container;
+
+}
+
+
+// ========================================
 // GENERAR ELEMENTOS
 // ========================================
 
@@ -64,38 +118,29 @@ function generateItems() {
         // LETRA
         const letter = document.createElement("h1");
 
+        letter.className = "itemLetter";
+
         letter.textContent = `${component.letter} |`;
 
-        // NOMBRE
+        // BLOQUE DE TEXTO: nombre y tipos (debajo)
+        const body = document.createElement("div");
+
+        body.className = "itemBody";
+
         const name = document.createElement("h3");
+
+        name.className = "itemName";
 
         name.textContent = component.name;
 
-        // CONTENEDOR DE TIPOS
-        const typesContainer = document.createElement("div");
+        body.appendChild(name);
 
-        typesContainer.className = "itemTypes";
-
-        // GENERAR TODOS LOS TIPOS DEL COMPONENTE
-        component.types.forEach(type => {
-
-            const typeElement = document.createElement("span");
-
-            typeElement.classList.add("type");
-
-            // Utilizar directamente la clase definida en JSON
-            typeElement.classList.add(type.class);
-
-            typeElement.textContent = type.label;
-
-            typesContainer.appendChild(typeElement);
-
-        });
+        // TIPOS (uno o varios) debajo del nombre
+        body.appendChild(createTypesElement(component));
 
         // AÑADIR ELEMENTOS
         item.appendChild(letter);
-        item.appendChild(name);
-        item.appendChild(typesContainer);
+        item.appendChild(body);
 
         // ACCESIBILIDAD
         item.setAttribute("role", "button");
@@ -231,6 +276,17 @@ function updateHardwareInfo(component) {
 
     document.getElementById("infoFullName").textContent =
         component.fullName;
+
+    // TIPOS bajo el nombre completo (se regeneran en cada selección)
+    const infoTypes = document.getElementById("infoTypes");
+
+    if (infoTypes) {
+
+        infoTypes.replaceChildren(
+            ...createTypesElement(component, "").childNodes
+        );
+
+    }
 
     document.getElementById("infoDescription").textContent =
         component.description;

@@ -1,4 +1,3 @@
-
 :root {
     --background: #080F1C;
     --surface: #101C2E;
@@ -300,6 +299,7 @@ body {
 .type_io  { color: #E5A5D7; background: #A05D9130; }
 .type_con { color: #B9C9DB; background: #59677950; }
 .type_dis { color: #FFD77D; background: #9B773530; }
+.type_vis { color: #FF9FD2; background: #B0457E30; }
 
 /* HARDWARE INFO SECTION */
 
@@ -508,4 +508,39 @@ body {
     flex-wrap: wrap;
     gap: 6px;
     min-width: 0;
+}
+
+
+/* ==============================
+   ITEM DEL LISTADO: NOMBRE Y TIPOS
+============================== */
+
+.itemLetter {
+    margin: 0;
+    flex-shrink: 0;
+    font-size: 2em;
+}
+
+.itemBody {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.itemName {
+    margin: 0;
+}
+
+/* Etiquetas más compactas dentro del listado */
+.item .type {
+    padding: 4px 8px;
+}
+
+.itemTypes {
+    margin-top: 4px;
+}
+
+.InfoHeader .itemTypes {
+    margin-top: 12px;
 }

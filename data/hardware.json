@@ -16,7 +16,7 @@
   },
   {
     "id": "002",
-    "letter": "T",
+    "letter": "R",
     "name": "RAM",
     "fullName": "Random Access Memory",
     "image": "assets/images/components/ram.png",
@@ -43,5 +43,24 @@
     ],
     "description": "Unidad de almacenamiento basada en memoria flash.",
     "function": "Almacena datos y programas de forma persistente."
+  },
+  {
+    "id": "004",
+    "letter": "G",
+    "name": "GPU",
+    "fullName": "Unidad de Procesamiento Gráfico",
+    "image": "assets/images/components/gpu.png",
+    "types": [
+      {
+        "label": "VIS · Gráficos",
+        "class": "type_vis"
+      },
+      {
+        "label": "CPU · Procesamiento",
+        "class": "type_cpu"
+      }
+    ],
+    "description": "La GPU es el procesador especializado en gráficos y cálculo en paralelo.",
+    "function": "Procesa imágenes, vídeo y cálculos masivamente paralelos."
   }
 ]
