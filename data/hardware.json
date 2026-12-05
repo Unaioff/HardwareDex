@@ -4,63 +4,42 @@
     "letter": "A",
     "name": "ALU",
     "fullName": "Arithmetic Logic Unit",
-    "image": "assets/images/components/alu.png",
+    "image": "assets/images/components/alu_labeled.webp",
     "description": "Es una parte del procesador (CPU) encargada de realizar operaciones matemáticas y lógicas. Forma parte de la estructura interna de la CPU",
     "function": "Sirve para realizar cálculos matemáticos, como sumas y restas, y operaciones lógicas, como comparaciones entre valores (mayor, menor o igual).",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "002",
     "letter": "R",
     "name": "RAM",
     "fullName": "Random Access Memory",
-    "image": "assets/images/components/ram.png",
+    "image": "assets/images/components/ram.webp",
     "description": "es un tipo de memoria del ordenador que almacena temporalmente los datos y programas que se están utilizando en ese momento",
     "function": "Permite que el procesador acceda rápidamente a la información necesaria para ejecutar programas y realizar tareas",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "003",
     "letter": "S",
     "name": "SSD",
     "fullName": "Unidad de estado sólido",
-    "image": "assets/images/components/ssd.png",
+    "image": "assets/images/components/nvme_ssd.webp",
     "description": "Dispositivo de almacenamiento que sirve para guardar de forma permanente los datos, programas y archivos del ordenador",
     "function": "Su función principal es almacenar el sistema operativo, las aplicaciones y los archivos, incluso cuando el ordenador está apagado.\n\nA diferencia de los discos duros tradicionales (HDD), no tiene piezas móviles, por lo que es más rápido, silencioso y resistente.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "004",
     "letter": "G",
     "name": "GPU",
     "fullName": "Unidad de Procesamiento Gráfico",
-    "image": "assets/images/components/gpu.png",
+    "image": "assets/images/components/gpu.webp",
     "description": "Es un procesador especializado en procesar gráficos e imágenes. Puede estar integrada en el procesador o ser una tarjeta gráfica independiente.",
     "function": "Sirve para procesar imágenes, vídeos, animaciones y gráficos en 3D. También ayuda a ejecutar videojuegos y programas que necesitan mucha potencia gráfica",
     "types": [
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      },
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
+      { "label": "VIS · Gráficos", "class": "type_vis" },
+      { "label": "CPU · Procesamiento", "class": "type_cpu" }
     ]
   },
   {
@@ -68,37 +47,27 @@
     "letter": "B",
     "name": "BIOS",
     "fullName": "Sistema Básico de Entrada y Salida",
-    "image": "assets/images/components/bios.png",
+    "image": "assets/images/components/bios.webp",
     "description": "Chip de memoria ROM (memoria de solo lectura) que se encuentra en las placas base",
     "function": "Permite acceder y configurar el sistema informático desde su nivel más básico, comprobando que todos los componentes del ordenador funcionan correctamente cuando se enciende.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "006",
     "letter": "H",
     "name": "HDD",
     "fullName": "Disco duro",
-    "image": "assets/images/components/hdd.png",
+    "image": "assets/images/components/hdd.webp",
     "description": "Un dispositivo de almacenamiento que permite guardar de forma permanente los datos, programas, documentos, imágenes y archivos del ordenador.",
     "function": "Funciona mediante discos magnéticos que giran y un cabezal que lee y escribe la información. \n\nA diferencia del SSD, tiene piezas móviles, por lo que suele ser más lento, pero ofrece una gran capacidad de almacenamiento a menor precio.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "007",
     "letter": "C",
     "name": "Chasis",
     "fullName": "Chasis/Caja",
-    "image": "assets/images/components/chasis.png",
+    "image": "assets/images/components/chasis.webp",
     "description": "Es la estructura que contiene y protege todos los componentes internos del ordenador",
     "function": "Su función principal es mantener los componentes organizados y protegidos, además de facilitar la ventilación y evitar que se sobrecalienten.",
     "types": []
@@ -108,108 +77,72 @@
     "letter": "P",
     "name": "Pila CMOS",
     "fullName": "Pila CMOS",
-    "image": "assets/images/components/cmos_battery.png",
+    "image": "assets/images/components/placeholder.webp",
     "description": "Pequeña batería que se encuentra en la placa base del ordenador",
     "function": "Su función es proporcionar energía para mantener la fecha, la hora y la configuración de la BIOS cuando el ordenador está apagado o desconectado de la corriente",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "009",
     "letter": "D",
     "name": "DVD",
     "fullName": "Disco Versatil Digital",
-    "image": "assets/images/components/dvd.png",
+    "image": "assets/images/components/dvd.webp",
     "description": "Disco óptico de laser rojo",
     "function": "Sirve para almacenar información, como películas, música, juegos y archivos\n\nTiene más capacidad que un CD y se lee mediante un lector láser",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "010",
     "letter": "B",
     "name": "Blu-ray",
     "fullName": "Blu-ray",
-    "image": "assets/images/components/blu-ray.png",
+    "image": "assets/images/components/blu-ray.webp",
     "description": "Es un disco óptico con mayor capacidad de almacenamiento que el CD y el DVD. Utiliza un láser azul para leer y escribir información",
     "function": "Sirve para almacenar y reproducir películas en alta definición, videojuegos y archivos de gran tamaño.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "011",
     "letter": "C",
     "name": "CD",
     "fullName": "Disco Compacto",
-    "image": "assets/images/components/cd.png",
+    "image": "assets/images/components/cd.webp",
     "description": "Es un disco óptico utilizado para almacenar información digital, como música, documentos y fotografías. Se lee mediante un láser",
     "function": "Guardar y reproducir música, archivos y otros datos digitales",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "012",
     "letter": "F",
     "name": "Floppy Disk",
     "fullName": "Disquete",
-    "image": "assets/images/components/floppy.png",
+    "image": "assets/images/components/floppy.webp",
     "description": "Es un dispositivo de almacenamiento portátil antiguo, formado por un disco magnético protegido por una carcasa de plástico",
     "function": "Sirve para guardar, transportar y transferir archivos de un ordenador a otro.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "013",
     "letter": "M",
     "name": "Motherboard",
     "fullName": "Placa Madre",
-    "image": "assets/images/components/motherboard.png",
+    "image": "assets/images/components/placeholder.webp",
     "description": "Es la placa principal del ordenador, donde se conectan todos los componentes, como el procesador (CPU), la memoria RAM, la tarjeta gráfica y los dispositivos de almacenamiento.",
     "function": "Sirve para conectar y permitir la comunicación entre todos los componentes del ordenador, distribuyendo también la energía necesaria para su funcionamiento.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "014",
     "letter": "A",
     "name": "AGP",
     "fullName": "Accelerated Graphics Port",
-    "image": "assets/images/components/agp.png",
+    "image": "assets/images/components/agp.webp",
     "description": "Puerto de expansión antiguo de la placa base diseñado exclusivamente para conectar tarjetas gráficas.",
     "function": "Daba a la tarjeta gráfica un acceso directo y rápido a la memoria y al procesador. Fue sustituido por PCI Express.",
     "types": [
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      },
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
+      { "label": "EXT · Expansión", "class": "type_ext" },
+      { "label": "VIS · Gráficos", "class": "type_vis" }
     ]
   },
   {
@@ -217,18 +150,12 @@
     "letter": "A",
     "name": "APU",
     "fullName": "Accelerated Processing Unit",
-    "image": "assets/images/components/apu.png",
+    "image": "assets/images/components/apu.webp",
     "description": "Procesador que integra en un mismo chip los núcleos de la CPU y una unidad gráfica.",
     "function": "Permite ejecutar tareas generales y gráficas sin necesidad de una tarjeta gráfica independiente.",
     "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      },
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
+      { "label": "CPU · Procesamiento", "class": "type_cpu" },
+      { "label": "VIS · Gráficos", "class": "type_vis" }
     ]
   },
   {
@@ -236,108 +163,72 @@
     "letter": "A",
     "name": "Altavoces",
     "fullName": "Altavoces",
-    "image": "assets/images/components/altavoces.png",
+    "image": "assets/images/components/altavoces.webp",
     "description": "Dispositivos de salida que convierten la señal eléctrica de audio en sonido.",
     "function": "Permiten escuchar música, vídeos, juegos y avisos del sistema.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "017",
     "letter": "A",
     "name": "Antena Wi-Fi",
     "fullName": "Antena Wi-Fi",
-    "image": "assets/images/components/antena_wi-fi.png",
+    "image": "assets/images/components/antena.webp",
     "description": "Elemento que emite y recibe las ondas de radio de las redes inalámbricas.",
     "function": "Mejora la señal y el alcance de la conexión Wi-Fi del ordenador o del router.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "018",
     "letter": "A",
     "name": "AIO",
     "fullName": "All-In-One Liquid Cooler",
-    "image": "assets/images/components/aio.wepb",
+    "image": "assets/images/components/aio.webp",
     "description": "Sistema de refrigeración líquida cerrado que incluye bomba, bloque de agua, tubos y radiador.",
     "function": "Extrae el calor del procesador y lo disipa en el radiador, con menos ruido y más eficacia que muchos disipadores de aire.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "019",
     "letter": "B",
     "name": "Bus",
     "fullName": "Bus de datos",
-    "image": "assets/images/components/bus.png",
+    "image": "assets/images/components/bus.webp",
     "description": "Conjunto de líneas eléctricas que comunican entre sí los componentes del ordenador.",
     "function": "Transporta datos, direcciones y señales de control entre la CPU, la memoria y los periféricos.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "020",
     "letter": "B",
     "name": "Batería",
     "fullName": "Batería de portátil",
-    "image": "assets/images/components/bateria.png",
+    "image": "assets/images/components/bateria.webp",
     "description": "Acumulador recargable de iones de litio que alimenta los equipos portátiles.",
     "function": "Permite usar el ordenador sin estar conectado a la corriente eléctrica.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "021",
     "letter": "B",
     "name": "Bluetooth",
     "fullName": "Módulo Bluetooth",
-    "image": "assets/images/components/bluetooth.png",
+    "image": "assets/images/components/bluetooth.webp",
     "description": "Chip de comunicación inalámbrica de corto alcance que incorporan muchas placas y portátiles.",
     "function": "Conecta sin cables dispositivos cercanos como auriculares, teclados, ratones y móviles.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "022",
     "letter": "B",
     "name": "Backplane",
     "fullName": "Placa trasera de almacenamiento",
-    "image": "assets/images/components/backplane.png",
+    "image": "assets/images/components/backplane.webp",
     "description": "Placa con conectores donde se enchufan directamente varias unidades de almacenamiento. Es habitual en servidores.",
     "function": "Alimenta y conecta los discos a la controladora sin necesidad de cables individuales, facilitando su sustitución.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -345,48 +236,32 @@
     "letter": "B",
     "name": "Buzzer",
     "fullName": "Zumbador de la placa base",
-    "image": "assets/images/components/buzzer.png",
+    "image": "assets/images/components/buzzer.webp",
     "description": "Pequeño altavoz interno que emite pitidos.",
     "function": "Avisa con diferentes secuencias de pitidos si hay errores de hardware durante el arranque (POST).",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "024",
     "letter": "C",
     "name": "CPU",
     "fullName": "Unidad Central de Procesamiento",
-    "image": "assets/images/components/cpu.png",
+    "image": "assets/images/components/cpu.webp",
     "description": "Es el procesador principal del ordenador, el chip que interpreta y ejecuta las instrucciones de los programas.",
     "function": "Coordina el funcionamiento del sistema y realiza la mayor parte de los cálculos. Se le suele llamar el «cerebro» del ordenador.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "025",
     "letter": "C",
     "name": "Caché",
     "fullName": "Memoria caché",
-    "image": "assets/images/components/cache.png",
+    "image": "assets/images/components/cache.webp",
     "description": "Memoria muy rápida y de poca capacidad integrada en el procesador, organizada en niveles (L1, L2 y L3).",
     "function": "Guarda los datos e instrucciones más usados para que la CPU no tenga que esperar a la RAM.",
     "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      },
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
+      { "label": "MEM · Memoria", "class": "type_mem" },
+      { "label": "CPU · Procesamiento", "class": "type_cpu" }
     ]
   },
   {
@@ -394,18 +269,12 @@
     "letter": "C",
     "name": "Cable SATA",
     "fullName": "Cable Serial ATA",
-    "image": "assets/images/components/cable_sata.png",
+    "image": "assets/images/components/cable_sata.webp",
     "description": "Cable fino y plano que conecta unidades de almacenamiento con la placa base.",
     "function": "Transmite los datos entre la placa base y discos duros, SSD y unidades ópticas.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -413,63 +282,42 @@
     "letter": "C",
     "name": "Condensador",
     "fullName": "Condensador electrolítico",
-    "image": "assets/images/components/condensador.png",
+    "image": "assets/images/components/condensador.webp",
     "description": "Componente electrónico que almacena energía eléctrica de forma temporal. Se ve en placas base, fuentes y tarjetas.",
     "function": "Estabiliza y filtra el voltaje para que los componentes reciban una corriente constante.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "028",
     "letter": "C",
     "name": "Chipset",
     "fullName": "Conjunto de chips de la placa base",
-    "image": "assets/images/components/chipset.png",
+    "image": "assets/images/components/chipset.webp",
     "description": "Grupo de circuitos de la placa base que gestiona la comunicación entre la CPU, la memoria y los periféricos.",
     "function": "Controla los puertos, las ranuras y el almacenamiento, y determina qué funciones admite la placa.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "029",
     "letter": "D",
     "name": "DIMM",
     "fullName": "Dual In-line Memory Module",
-    "image": "assets/images/components/dimm.png",
+    "image": "assets/images/components/dimm.webp",
     "description": "Módulo de memoria con chips en una placa alargada que se inserta en las ranuras de la placa base.",
     "function": "Es el formato en el que se instala la memoria RAM en los ordenadores de sobremesa.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "030",
     "letter": "D",
     "name": "DisplayPort",
     "fullName": "DisplayPort",
-    "image": "assets/images/components/displayport.png",
+    "image": "assets/images/components/dp.webp",
     "description": "Conector digital de vídeo y audio de alto ancho de banda.",
     "function": "Conecta el ordenador con monitores, sobre todo en equipos con altas resoluciones y frecuencias de refresco.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "DIS · Pantalla", "class": "type_dis" }
     ]
   },
   {
@@ -477,63 +325,42 @@
     "letter": "D",
     "name": "Disipador",
     "fullName": "Disipador de calor",
-    "image": "assets/images/components/disipador.png",
+    "image": "assets/images/components/disipador.webp",
     "description": "Pieza metálica con aletas, normalmente de aluminio o cobre, que se coloca sobre chips como la CPU.",
     "function": "Absorbe el calor del componente y lo reparte en el aire, ayudado a menudo por un ventilador.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "032",
     "letter": "D",
     "name": "DDR5",
     "fullName": "Double Data Rate 5",
-    "image": "assets/images/components/ddr5.png",
+    "image": "assets/images/components/ddr.webp",
     "description": "Quinta generación de la memoria RAM DDR, más rápida y eficiente que la anterior (DDR4).",
     "function": "Ofrece mayor velocidad y capacidad por módulo para alimentar de datos al procesador.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "033",
     "letter": "D",
     "name": "DAC",
     "fullName": "Convertidor Digital-Analógico",
-    "image": "assets/images/components/dac.png",
+    "image": "assets/images/components/dac.webp",
     "description": "Circuito que transforma datos digitales en una señal eléctrica analógica.",
     "function": "Convierte el audio digital en la señal que llega a los altavoces y auriculares.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "034",
     "letter": "E",
     "name": "eSATA",
     "fullName": "External SATA",
-    "image": "assets/images/components/esata.png",
+    "image": "assets/images/components/esata.webp",
     "description": "Variante del puerto SATA pensada para conectar discos externos.",
     "function": "Permite conectar unidades de almacenamiento fuera de la caja con la velocidad de SATA.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -541,48 +368,32 @@
     "letter": "E",
     "name": "Ethernet",
     "fullName": "Tarjeta de red Ethernet",
-    "image": "assets/images/components/ethernet.png",
+    "image": "assets/images/components/ethernet.webp",
     "description": "Interfaz de red por cable, integrada en la placa base o en una tarjeta de expansión.",
     "function": "Conecta el ordenador a una red local o a Internet mediante un cable.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "036",
     "letter": "E",
     "name": "EEPROM",
     "fullName": "Electrically Erasable Programmable ROM",
-    "image": "assets/images/components/eeprom.png",
+    "image": "assets/images/components/eeprom.webp",
     "description": "Memoria no volátil cuyo contenido puede borrarse y reescribirse eléctricamente.",
     "function": "Guarda configuraciones y firmware, como los datos de la BIOS, que se conservan sin energía.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "037",
     "letter": "E",
     "name": "eGPU",
     "fullName": "Tarjeta gráfica externa",
-    "image": "assets/images/components/egpu.png",
+    "image": "assets/images/components/egpu.webp",
     "description": "Tarjeta gráfica alojada en una caja externa que se conecta al equipo, normalmente por Thunderbolt.",
     "function": "Añade potencia gráfica a portátiles o equipos compactos sin abrirlos.",
     "types": [
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      },
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      }
+      { "label": "VIS · Gráficos", "class": "type_vis" },
+      { "label": "EXT · Expansión", "class": "type_ext" }
     ]
   },
   {
@@ -590,93 +401,62 @@
     "letter": "E",
     "name": "Escáner",
     "fullName": "Escáner",
-    "image": "assets/images/components/escaner.png",
+    "image": "assets/images/components/escaner.webp",
     "description": "Dispositivo de entrada que digitaliza documentos e imágenes.",
     "function": "Convierte papel y fotografías en archivos digitales.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "039",
     "letter": "F",
     "name": "Fuente de alimentación",
     "fullName": "Power Supply Unit (PSU)",
-    "image": "assets/images/components/fuente_de_alimentacion.png",
+    "image": "assets/images/components/fuente-alimentacion.webp",
     "description": "Componente que convierte la corriente alterna de la red en las corrientes continuas que usa el ordenador.",
     "function": "Suministra la energía eléctrica a la placa base, la tarjeta gráfica, los discos y el resto de componentes.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "040",
     "letter": "F",
     "name": "FPGA",
     "fullName": "Field-Programmable Gate Array",
-    "image": "assets/images/components/fpga.png",
+    "image": "assets/images/components/FPGA.webp",
     "description": "Chip formado por bloques lógicos que se pueden reconfigurar después de fabricarlo.",
     "function": "Permite crear circuitos digitales a medida, usados para acelerar tareas específicas, prototipos y equipos de red.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "041",
     "letter": "F",
     "name": "FireWire",
     "fullName": "IEEE 1394",
-    "image": "assets/images/components/firewire.png",
+    "image": "assets/images/components/firewire.webp",
     "description": "Puerto de alta velocidad desarrollado por Apple, muy usado en cámaras de vídeo y equipos de audio.",
     "function": "Transmite datos y vídeo entre el ordenador y dispositivos externos.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "042",
     "letter": "F",
     "name": "Flash Drive",
     "fullName": "Memoria USB",
-    "image": "assets/images/components/flash_drive.png",
+    "image": "assets/images/components/flash.webp",
     "description": "Dispositivo de almacenamiento portátil de memoria flash con conector USB.",
     "function": "Sirve para guardar, transportar y copiar archivos entre equipos.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "043",
     "letter": "F",
     "name": "Fibra óptica",
     "fullName": "Cable de fibra óptica",
-    "image": "assets/images/components/fibra_optica.png",
+    "image": "assets/images/components/fibra.webp",
     "description": "Cable de hilos de vidrio o plástico que transmite los datos en forma de pulsos de luz.",
     "function": "Permite enviar datos a gran velocidad y a largas distancias con pocas pérdidas.",
     "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "NET · Red", "class": "type_net" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -684,18 +464,12 @@
     "letter": "G",
     "name": "GDDR6",
     "fullName": "Graphics Double Data Rate 6",
-    "image": "assets/images/components/gddr6.png",
+    "image": "assets/images/components/gddr.webp",
     "description": "Tipo de memoria diseñada para tarjetas gráficas, con un gran ancho de banda.",
     "function": "Almacena texturas, imágenes y datos que la GPU necesita procesar con rapidez.",
     "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      },
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
+      { "label": "MEM · Memoria", "class": "type_mem" },
+      { "label": "VIS · Gráficos", "class": "type_vis" }
     ]
   },
   {
@@ -703,33 +477,22 @@
     "letter": "G",
     "name": "Gamepad",
     "fullName": "Mando de juego",
-    "image": "assets/images/components/gamepad.png",
+    "image": "assets/images/components/gamepad.webp",
     "description": "Dispositivo de entrada con botones, gatillos y palancas, pensado sobre todo para videojuegos.",
     "function": "Permite controlar juegos y aplicaciones sin teclado ni ratón.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "046",
     "letter": "G",
     "name": "GPIO",
     "fullName": "General Purpose Input/Output",
-    "image": "assets/images/components/gpio.png",
+    "image": "assets/images/components/gpi.webp",
     "description": "Pines configurables que permiten conectar sensores, LED y otros circuitos a una placa.",
     "function": "Sirven para leer señales del exterior y controlar dispositivos electrónicos. Son típicos de la Raspberry Pi.",
     "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "I/O · Entrada/Salida", "class": "type_io" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -737,33 +500,22 @@
     "letter": "G",
     "name": "GPS",
     "fullName": "Módulo GPS",
-    "image": "assets/images/components/gps.png",
+    "image": "assets/images/components/gps.webp",
     "description": "Receptor que calcula la posición mediante las señales de los satélites de navegación.",
     "function": "Determina la ubicación, la velocidad y la hora exacta del dispositivo.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "048",
     "letter": "G",
     "name": "Generador de reloj",
     "fullName": "Clock generator",
-    "image": "assets/images/components/generador_de_reloj.png",
+    "image": "assets/images/components/gen_rel.webp",
     "description": "Circuito que produce la señal de reloj que marca el ritmo de los componentes.",
     "function": "Sincroniza el funcionamiento de la CPU, la memoria y los buses con una frecuencia estable.",
     "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "CPU · Procesamiento", "class": "type_cpu" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -771,18 +523,12 @@
     "letter": "H",
     "name": "HDMI",
     "fullName": "High-Definition Multimedia Interface",
-    "image": "assets/images/components/hdmi.png",
+    "image": "assets/images/components/hdmi.webp",
     "description": "Conector digital que transmite vídeo y audio por un solo cable.",
     "function": "Conecta el ordenador con monitores, televisores y proyectores.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "DIS · Pantalla", "class": "type_dis" }
     ]
   },
   {
@@ -790,18 +536,12 @@
     "letter": "H",
     "name": "Hub USB",
     "fullName": "Concentrador USB",
-    "image": "assets/images/components/hub_usb.png",
+    "image": "assets/images/components/hub.webp",
     "description": "Dispositivo que convierte un puerto USB en varios.",
     "function": "Amplía el número de puertos disponibles para conectar más periféricos.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -809,48 +549,32 @@
     "letter": "H",
     "name": "Heatpipe",
     "fullName": "Tubo de calor",
-    "image": "assets/images/components/heatpipe.png",
+    "image": "assets/images/components/heatpipe.webp",
     "description": "Tubo de cobre sellado que contiene un líquido que se evapora y se condensa en su interior.",
     "function": "Transporta el calor de la CPU o la GPU hacia las aletas del disipador.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "052",
     "letter": "H",
     "name": "Headset",
     "fullName": "Auriculares con micrófono",
-    "image": "assets/images/components/headset.png",
+    "image": "assets/images/components/headset.webp",
     "description": "Conjunto de auriculares y micrófono en un solo dispositivo.",
     "function": "Permite escuchar audio y hablar en llamadas, videoconferencias y juegos.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "053",
     "letter": "H",
     "name": "HBM",
     "fullName": "High Bandwidth Memory",
-    "image": "assets/images/components/hbm.png",
+    "image": "assets/images/components/hbm.webp",
     "description": "Memoria apilada en vertical y situada junto al procesador, con un ancho de banda muy elevado.",
     "function": "Alimenta de datos a GPU y aceleradores de alto rendimiento con menor consumo que la GDDR.",
     "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      },
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
+      { "label": "MEM · Memoria", "class": "type_mem" },
+      { "label": "VIS · Gráficos", "class": "type_vis" }
     ]
   },
   {
@@ -858,33 +582,22 @@
     "letter": "I",
     "name": "Impresora",
     "fullName": "Impresora",
-    "image": "assets/images/components/impresora.png",
+    "image": "assets/images/components/impresora.webp",
     "description": "Dispositivo de salida que reproduce en papel textos e imágenes del ordenador.",
     "function": "Imprime documentos, fotografías y otros archivos.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "055",
     "letter": "I",
     "name": "iGPU",
     "fullName": "Gráficos integrados",
-    "image": "assets/images/components/igpu.png",
+    "image": "assets/images/components/igpu.webp",
     "description": "Unidad gráfica incluida dentro del procesador, que comparte la memoria RAM del sistema.",
     "function": "Genera la imagen en pantalla sin necesitar una tarjeta gráfica dedicada.",
     "types": [
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      },
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
+      { "label": "VIS · Gráficos", "class": "type_vis" },
+      { "label": "CPU · Procesamiento", "class": "type_cpu" }
     ]
   },
   {
@@ -892,18 +605,12 @@
     "letter": "I",
     "name": "IDE",
     "fullName": "Integrated Drive Electronics",
-    "image": "assets/images/components/ide.png",
+    "image": "assets/images/components/ide.webp",
     "description": "Antigua interfaz paralela para conectar discos duros y unidades ópticas, también llamada PATA.",
     "function": "Comunicaba la placa base con las unidades de almacenamiento antes de aparecer SATA.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -911,33 +618,22 @@
     "letter": "I",
     "name": "InfiniBand",
     "fullName": "InfiniBand",
-    "image": "assets/images/components/infiniband.png",
+    "image": "assets/images/components/infiniband.webp",
     "description": "Tecnología de red de muy alta velocidad y baja latencia, usada en supercomputadores y centros de datos.",
     "function": "Interconecta servidores y sistemas de almacenamiento con un gran rendimiento.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "058",
     "letter": "I",
     "name": "IrDA",
     "fullName": "Infrared Data Association",
-    "image": "assets/images/components/irda.png",
+    "image": "assets/images/components/irda.webp",
     "description": "Estándar de comunicación inalámbrica de corto alcance mediante luz infrarroja.",
     "function": "Permitía transferir datos entre portátiles, móviles y periféricos a corta distancia y en línea recta.",
     "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "NET · Red", "class": "type_net" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -945,33 +641,22 @@
     "letter": "J",
     "name": "Joystick",
     "fullName": "Palanca de mando",
-    "image": "assets/images/components/joystick.png",
+    "image": "assets/images/components/joystick.webp",
     "description": "Dispositivo de entrada con una palanca que detecta la dirección en la que se inclina.",
     "function": "Controla el movimiento en videojuegos, simuladores de vuelo y otras aplicaciones.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "060",
     "letter": "J",
     "name": "Jack 3,5 mm",
     "fullName": "Conector de audio",
-    "image": "assets/images/components/jack_3_5_mm.png",
+    "image": "assets/images/components/jack.webp",
     "description": "Conector cilíndrico estándar para señales de audio analógicas.",
     "function": "Conecta auriculares, micrófonos y altavoces al ordenador.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -979,78 +664,52 @@
     "letter": "J",
     "name": "Jumper",
     "fullName": "Puente de configuración",
-    "image": "assets/images/components/jumper.png",
+    "image": "assets/images/components/jumper.webp",
     "description": "Pequeña pieza que cierra el circuito entre dos pines de una placa.",
     "function": "Permite activar o cambiar opciones de hardware, como borrar la CMOS o elegir el modo de un disco.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "062",
     "letter": "J",
     "name": "JBOD",
     "fullName": "Just a Bunch Of Disks",
-    "image": "assets/images/components/jbod.png",
+    "image": "assets/images/components/JBOD.webp",
     "description": "Forma de agrupar varios discos de modo que el sistema los vea como unidades independientes o como un único volumen concatenado.",
     "function": "Aprovecha la capacidad de todos los discos, aunque sin ofrecer la redundancia de RAID.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "063",
     "letter": "J",
     "name": "JTAG",
     "fullName": "Joint Test Action Group",
-    "image": "assets/images/components/jtag.png",
+    "image": "assets/images/components/jtag.webp",
     "description": "Interfaz estándar de depuración y prueba que permite acceder a los pines internos de un chip.",
     "function": "Sirve para probar placas, depurar procesadores y programar firmware.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "064",
     "letter": "K",
     "name": "Keyboard",
     "fullName": "Teclado",
-    "image": "assets/images/components/keyboard.png",
+    "image": "assets/images/components/keyboard.webp",
     "description": "Dispositivo de entrada formado por teclas que representan letras, números y funciones.",
     "function": "Permite introducir texto, órdenes y atajos en el ordenador.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "065",
     "letter": "K",
     "name": "KVM",
     "fullName": "Keyboard, Video, Mouse Switch",
-    "image": "assets/images/components/kvm.png",
+    "image": "assets/images/components/kvm.webp",
     "description": "Conmutador que comparte un teclado, un monitor y un ratón entre varios ordenadores.",
     "function": "Permite controlar varios equipos con un único conjunto de periféricos.",
     "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "I/O · Entrada/Salida", "class": "type_io" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -1058,63 +717,42 @@
     "letter": "K",
     "name": "Kensington Lock",
     "fullName": "Candado Kensington",
-    "image": "assets/images/components/kensington_lock.png",
+    "image": "assets/images/components/kensington.webp",
     "description": "Ranura de seguridad estándar presente en portátiles, monitores y otros equipos.",
     "function": "Permite anclar el equipo a un mueble con un cable para evitar robos.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "067",
     "letter": "K",
     "name": "Kinect",
     "fullName": "Sensor de movimiento",
-    "image": "assets/images/components/kinect.png",
+    "image": "assets/images/components/kinnect.webp",
     "description": "Sensor con cámara y proyector de infrarrojos que detecta el movimiento y la profundidad.",
     "function": "Permite controlar juegos y programas con gestos y con el cuerpo.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "068",
     "letter": "K",
     "name": "Keypad",
     "fullName": "Teclado numérico",
-    "image": "assets/images/components/keypad.png",
+    "image": "assets/images/components/keypad.webp",
     "description": "Teclado reducido formado por dígitos y operadores matemáticos.",
     "function": "Facilita la introducción rápida de números y cálculos.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "069",
     "letter": "L",
     "name": "LGA",
     "fullName": "Land Grid Array",
-    "image": "assets/images/components/lga.png",
+    "image": "assets/images/components/lga.webp",
     "description": "Tipo de zócalo en el que los contactos están en la placa base y la CPU tiene superficies planas.",
     "function": "Conecta el procesador con la placa; es el formato usado por los procesadores Intel de sobremesa.",
     "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "CPU · Procesamiento", "class": "type_cpu" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -1122,33 +760,22 @@
     "letter": "L",
     "name": "LED",
     "fullName": "Diodo emisor de luz",
-    "image": "assets/images/components/led.png",
+    "image": "assets/images/components/led.webp",
     "description": "Componente semiconductor que emite luz al circular corriente por él.",
     "function": "Sirve como indicador de estado y como fuente de luz en pantallas y en la iluminación RGB.",
-    "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
-    ]
+    "types": [{ "label": "DIS · Pantalla", "class": "type_dis" }]
   },
   {
     "id": "071",
     "letter": "L",
     "name": "Lector de tarjetas",
     "fullName": "Card Reader",
-    "image": "assets/images/components/lector_de_tarjetas.png",
+    "image": "assets/images/components/card_reader.webp",
     "description": "Dispositivo que lee y escribe tarjetas de memoria como SD o microSD.",
     "function": "Permite transferir fotos y archivos desde cámaras y otros dispositivos.",
     "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "I/O · Entrada/Salida", "class": "type_io" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -1156,97 +783,63 @@
     "letter": "L",
     "name": "LCD",
     "fullName": "Pantalla de cristal líquido",
-    "image": "assets/images/components/lcd.png",
+    "image": "assets/images/components/lcd_disp.webp",
     "description": "Pantalla que usa cristales líquidos y una retroiluminación para formar la imagen.",
     "function": "Muestra la información visual en monitores y portátiles.",
-    "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
-    ]
+    "types": [{ "label": "DIS · Pantalla", "class": "type_dis" }]
   },
   {
     "id": "073",
     "letter": "L",
     "name": "Lápiz óptico",
     "fullName": "Light pen",
-    "image": "assets/images/components/lapiz_optico.png",
+    "image": "assets/images/components/light_pen.webp",
     "description": "Dispositivo de entrada con forma de bolígrafo que detecta la luz de la pantalla.",
     "function": "Permitía señalar y dibujar directamente sobre el monitor.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "074",
     "letter": "M",
     "name": "Monitor",
     "fullName": "Monitor",
-    "image": "assets/images/components/monitor.png",
+    "image": "assets/images/components/monitor.webp",
     "description": "Dispositivo de salida que muestra las imágenes que genera el ordenador.",
     "function": "Permite ver el escritorio, los programas, los vídeos y los juegos.",
-    "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
-    ]
+    "types": [{ "label": "DIS · Pantalla", "class": "type_dis" }]
   },
   {
     "id": "075",
     "letter": "M",
     "name": "Mouse",
     "fullName": "Ratón",
-    "image": "assets/images/components/mouse.png",
+    "image": "assets/images/components/wireless_mouse.webp",
     "description": "Dispositivo de entrada que detecta su movimiento sobre una superficie.",
     "function": "Mueve el cursor y permite seleccionar y arrastrar elementos en la pantalla.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "076",
     "letter": "M",
     "name": "Micrófono",
     "fullName": "Micrófono",
-    "image": "assets/images/components/microfono.png",
+    "image": "assets/images/components/micro.webp",
     "description": "Dispositivo de entrada que convierte el sonido en una señal eléctrica.",
     "function": "Permite grabar voz y audio, y hablar en llamadas y videoconferencias.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "077",
     "letter": "M",
     "name": "M.2",
     "fullName": "Ranura M.2",
-    "image": "assets/images/components/m_2.png",
+    "image": "assets/images/components/M2.webp",
     "description": "Formato compacto de ranura y de módulos para SSD, tarjetas Wi-Fi y otros dispositivos.",
     "function": "Conecta unidades de almacenamiento NVMe y otros módulos directamente a la placa base.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      },
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" },
+      { "label": "EXT · Expansión", "class": "type_ext" }
     ]
   },
   {
@@ -1254,78 +847,52 @@
     "letter": "M",
     "name": "Módem",
     "fullName": "Modulador-Demodulador",
-    "image": "assets/images/components/modem.png",
+    "image": "assets/images/components/modem.webp",
     "description": "Dispositivo que convierte las señales digitales en señales aptas para una línea de comunicación, y a la inversa.",
     "function": "Conecta el equipo a Internet a través de la línea telefónica, el cable o la fibra.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "079",
     "letter": "N",
     "name": "NVMe",
     "fullName": "Non-Volatile Memory Express",
-    "image": "assets/images/components/nvme.png",
+    "image": "assets/images/components/nvme_ssd.webp",
     "description": "Protocolo diseñado para SSD que se comunican por PCI Express.",
     "function": "Ofrece velocidades muy superiores a SATA al reducir la latencia del acceso al almacenamiento.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "080",
     "letter": "N",
     "name": "NIC",
     "fullName": "Network Interface Card",
-    "image": "assets/images/components/nic.png",
+    "image": "assets/images/components/nic.webp",
     "description": "Tarjeta o chip que conecta el ordenador a una red.",
     "function": "Envía y recibe datos por la red, por cable o de forma inalámbrica.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "081",
     "letter": "N",
     "name": "NPU",
     "fullName": "Neural Processing Unit",
-    "image": "assets/images/components/npu.png",
+    "image": "assets/images/components/npu.webp",
     "description": "Procesador especializado en acelerar tareas de inteligencia artificial y redes neuronales.",
     "function": "Ejecuta modelos de IA de forma eficiente y con bajo consumo.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "082",
     "letter": "N",
     "name": "NAS",
     "fullName": "Network Attached Storage",
-    "image": "assets/images/components/nas.png",
+    "image": "assets/images/components/nas.webp",
     "description": "Equipo de almacenamiento con sus propios discos conectado a la red local.",
     "function": "Permite guardar y compartir archivos y copias de seguridad entre varios dispositivos.",
     "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      },
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
+      { "label": "STO · Almacenamiento", "class": "type_sto" },
+      { "label": "NET · Red", "class": "type_net" }
     ]
   },
   {
@@ -1333,18 +900,12 @@
     "letter": "N",
     "name": "NFC",
     "fullName": "Near Field Communication",
-    "image": "assets/images/components/nfc.png",
+    "image": "assets/images/components/nfc.webp",
     "description": "Tecnología inalámbrica de muy corto alcance, de unos pocos centímetros.",
     "function": "Permite pagos sin contacto, emparejar dispositivos e intercambiar pequeños datos.",
     "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "NET · Red", "class": "type_net" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -1352,18 +913,12 @@
     "letter": "O",
     "name": "Optane",
     "fullName": "Memoria Intel Optane",
-    "image": "assets/images/components/optane.png",
+    "image": "assets/images/components/optane.webp",
     "description": "Memoria no volátil de Intel basada en la tecnología 3D XPoint, de baja latencia.",
     "function": "Se usó como caché para acelerar discos y como almacenamiento de alto rendimiento.",
     "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "MEM · Memoria", "class": "type_mem" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -1371,78 +926,52 @@
     "letter": "O",
     "name": "OLED",
     "fullName": "Organic Light-Emitting Diode",
-    "image": "assets/images/components/oled.png",
+    "image": "assets/images/components/oled.webp",
     "description": "Pantalla en la que cada píxel emite su propia luz mediante diodos orgánicos.",
     "function": "Ofrece negros profundos, mucho contraste y colores intensos sin retroiluminación.",
-    "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
-    ]
+    "types": [{ "label": "DIS · Pantalla", "class": "type_dis" }]
   },
   {
     "id": "086",
     "letter": "O",
     "name": "Oscilador",
     "fullName": "Oscilador de cuarzo",
-    "image": "assets/images/components/oscilador.png",
+    "image": "assets/images/components/crystal_oscilator.webp",
     "description": "Componente que vibra a una frecuencia exacta al aplicarle corriente, gracias a un cristal de cuarzo.",
     "function": "Genera la señal de reloj básica que marca el ritmo del sistema.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "087",
     "letter": "O",
     "name": "Optical Drive",
     "fullName": "Unidad óptica",
-    "image": "assets/images/components/optical_drive.png",
+    "image": "assets/images/components/internal_opticaldrive.webp",
     "description": "Dispositivo que lee, y a veces graba, discos como CD, DVD y Blu-ray mediante un láser.",
     "function": "Permite acceder a los datos, la música y las películas de los discos ópticos.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "088",
     "letter": "O",
     "name": "OCuLink",
     "fullName": "OCuLink",
-    "image": "assets/images/components/oculink.png",
+    "image": "assets/images/components/oculink.webp",
     "description": "Conector y cable de alta velocidad que lleva líneas PCI Express fuera de la placa.",
     "function": "Conecta SSD o tarjetas gráficas externas con un rendimiento cercano al de una ranura interna.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "089",
     "letter": "P",
     "name": "PCIe",
     "fullName": "PCI Express",
-    "image": "assets/images/components/pcie.png",
+    "image": "assets/images/components/pci.webp",
     "description": "Estándar de bus serie y de ranuras de expansión de la placa base.",
     "function": "Conecta tarjetas gráficas, SSD NVMe, tarjetas de red y otros dispositivos de alta velocidad.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "EXT · Expansión", "class": "type_ext" }
     ]
   },
   {
@@ -1450,48 +979,32 @@
     "letter": "P",
     "name": "PCB",
     "fullName": "Printed Circuit Board",
-    "image": "assets/images/components/pcb.png",
+    "image": "assets/images/components/pcb.webp",
     "description": "Placa con pistas de cobre que conecta eléctricamente los componentes soldados sobre ella.",
     "function": "Sirve de soporte y de red de conexiones de placas base, tarjetas y casi cualquier equipo electrónico.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "091",
     "letter": "P",
     "name": "Pasta térmica",
     "fullName": "Compuesto térmico",
-    "image": "assets/images/components/pasta_termica.png",
+    "image": "assets/images/components/thermal_paste.webp",
     "description": "Sustancia conductora del calor que se aplica entre un chip y su disipador.",
     "function": "Rellena las imperfecciones de las superficies para transferir mejor el calor al disipador.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "092",
     "letter": "P",
     "name": "Pantalla táctil",
     "fullName": "Touchscreen",
-    "image": "assets/images/components/pantalla_tactil.png",
+    "image": "assets/images/components/touchscreen.webp",
     "description": "Pantalla que detecta el contacto de los dedos o de un lápiz sobre su superficie.",
     "function": "Muestra imágenes y permite interactuar directamente con ellas.",
     "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "DIS · Pantalla", "class": "type_dis" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -1499,18 +1012,12 @@
     "letter": "P",
     "name": "Puerto paralelo",
     "fullName": "Parallel port",
-    "image": "assets/images/components/puerto_paralelo.png",
+    "image": "assets/images/components/parrallel_port_db25.webp",
     "description": "Antiguo conector que envía varios bits de datos a la vez.",
     "function": "Se usaba sobre todo para conectar impresoras y escáneres antiguos.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -1518,33 +1025,22 @@
     "letter": "Q",
     "name": "QLC NAND",
     "fullName": "Quad-Level Cell NAND",
-    "image": "assets/images/components/qlc_nand.png",
+    "image": "assets/images/components/qlc.webp",
     "description": "Tipo de memoria flash que guarda cuatro bits en cada celda.",
     "function": "Ofrece mucha capacidad a bajo coste en SSD, aunque con menor velocidad de escritura y menos durabilidad.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "095",
     "letter": "Q",
     "name": "QSFP",
     "fullName": "Quad Small Form-factor Pluggable",
-    "image": "assets/images/components/qsfp.png",
+    "image": "assets/images/components/qsfp.webp",
     "description": "Módulo transceptor intercambiable para redes de alta velocidad.",
     "function": "Conecta conmutadores y servidores con fibra o cobre a 40, 100 o más Gbps.",
     "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "NET · Red", "class": "type_net" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -1552,18 +1048,12 @@
     "letter": "Q",
     "name": "QPI",
     "fullName": "QuickPath Interconnect",
-    "image": "assets/images/components/qpi.png",
+    "image": "assets/images/components/qpi.webp",
     "description": "Bus punto a punto que Intel usó para comunicar el procesador con el chipset y con otras CPU.",
     "function": "Sustituyó al antiguo bus frontal y aumentó el ancho de banda entre la CPU y el resto del sistema.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "CPU · Procesamiento", "class": "type_cpu" }
     ]
   },
   {
@@ -1571,108 +1061,72 @@
     "letter": "Q",
     "name": "Quadro",
     "fullName": "NVIDIA Quadro",
-    "image": "assets/images/components/quadro.png",
+    "image": "assets/images/components/quadro.webp",
     "description": "Línea de tarjetas gráficas profesionales de NVIDIA, hoy sustituida por la gama RTX profesional.",
     "function": "Acelera diseño CAD, renderizado 3D y edición de vídeo con controladores certificados.",
-    "types": [
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
-    ]
+    "types": [{ "label": "VIS · Gráficos", "class": "type_vis" }]
   },
   {
     "id": "098",
     "letter": "Q",
     "name": "QDR SRAM",
     "fullName": "Quad Data Rate SRAM",
-    "image": "assets/images/components/qdr_sram.png",
+    "image": "assets/images/components/qdr.webp",
     "description": "Memoria estática de muy alta velocidad con puertos de lectura y escritura independientes, que permite cuatro transferencias por ciclo de reloj.",
     "function": "Se usa en equipos de red como memoria de rápido acceso para tablas y búferes.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "099",
     "letter": "R",
     "name": "Router",
     "fullName": "Enrutador",
-    "image": "assets/images/components/router.png",
+    "image": "assets/images/components/wifi_router.webp",
     "description": "Dispositivo que conecta varias redes y dirige el tráfico de datos entre ellas.",
     "function": "Reparte la conexión a Internet entre los dispositivos de una red local.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "100",
     "letter": "R",
     "name": "RAID",
     "fullName": "Redundant Array of Independent Disks",
-    "image": "assets/images/components/raid.png",
+    "image": "assets/images/components/raid.webp",
     "description": "Sistema que combina varios discos en una única unidad lógica.",
     "function": "Mejora la velocidad, la tolerancia a fallos o ambas, según el nivel de RAID elegido.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "101",
     "letter": "R",
     "name": "Radiador",
     "fullName": "Radiador de refrigeración líquida",
-    "image": "assets/images/components/radiador.png",
+    "image": "assets/images/components/radiator.webp",
     "description": "Intercambiador de calor con aletas por donde circula el líquido refrigerante.",
     "function": "Cede al aire, con la ayuda de ventiladores, el calor que el líquido ha absorbido de la CPU o la GPU.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "102",
     "letter": "R",
     "name": "ROM",
     "fullName": "Read-Only Memory",
-    "image": "assets/images/components/rom.png",
+    "image": "assets/images/components/rom.webp",
     "description": "Memoria no volátil cuyo contenido se escribe en fábrica y solo se puede leer.",
     "function": "Guarda el firmware de arranque y las instrucciones básicas del equipo.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "103",
     "letter": "R",
     "name": "RJ-45",
     "fullName": "Registered Jack 45",
-    "image": "assets/images/components/rj-45.png",
+    "image": "assets/images/components/rj45.webp",
     "description": "Conector de ocho pines usado en los cables Ethernet.",
     "function": "Enchufa el cable de red en el ordenador, el router o el switch.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "NET · Red", "class": "type_net" }
     ]
   },
   {
@@ -1680,18 +1134,12 @@
     "letter": "S",
     "name": "SATA",
     "fullName": "Serial ATA",
-    "image": "assets/images/components/sata.png",
+    "image": "assets/images/components/cable_sata.webp",
     "description": "Interfaz serie que comunica la placa base con unidades de almacenamiento.",
     "function": "Transfiere los datos entre la placa y los discos duros, SSD y unidades ópticas.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "STO · Almacenamiento", "class": "type_sto" }
     ]
   },
   {
@@ -1699,18 +1147,12 @@
     "letter": "S",
     "name": "Socket",
     "fullName": "Zócalo de CPU",
-    "image": "assets/images/components/socket.png",
+    "image": "assets/images/components/socket.webp",
     "description": "Base de la placa donde se instala el procesador.",
     "function": "Sujeta la CPU y la conecta eléctricamente con la placa base.",
     "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "CPU · Procesamiento", "class": "type_cpu" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -1718,63 +1160,42 @@
     "letter": "S",
     "name": "Switch",
     "fullName": "Conmutador de red",
-    "image": "assets/images/components/switch.png",
+    "image": "assets/images/components/switch.webp",
     "description": "Dispositivo que conecta varios equipos de una red local y reenvía los datos solo al destinatario.",
     "function": "Permite que muchos dispositivos se comuniquen entre sí con eficiencia.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "107",
     "letter": "S",
     "name": "SoC",
     "fullName": "System on a Chip",
-    "image": "assets/images/components/soc.png",
+    "image": "assets/images/components/sOc.webp",
     "description": "Chip que integra CPU, GPU, memoria, controladores y otros elementos en un solo circuito.",
     "function": "Reduce el tamaño y el consumo; es habitual en móviles, tablets y mini PC.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "108",
     "letter": "S",
     "name": "SD Card",
     "fullName": "Secure Digital",
-    "image": "assets/images/components/sd_card.png",
+    "image": "assets/images/components/sd.webp",
     "description": "Tarjeta de memoria flash pequeña y extraíble, disponible en formatos SD y microSD.",
     "function": "Guarda fotos, vídeos y datos de cámaras, móviles y consolas.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "109",
     "letter": "T",
     "name": "Tarjeta de sonido",
     "fullName": "Sound Card",
-    "image": "assets/images/components/tarjeta_de_sonido.png",
+    "image": "assets/images/components/soundcard.webp",
     "description": "Tarjeta de expansión, o chip integrado, que procesa el audio del ordenador.",
     "function": "Convierte el sonido digital en analógico y a la inversa, con entradas y salidas de audio.",
     "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      },
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      }
+      { "label": "I/O · Entrada/Salida", "class": "type_io" },
+      { "label": "EXT · Expansión", "class": "type_ext" }
     ]
   },
   {
@@ -1782,78 +1203,52 @@
     "letter": "T",
     "name": "Touchpad",
     "fullName": "Panel táctil",
-    "image": "assets/images/components/touchpad.png",
+    "image": "assets/images/components/touchpad.webp",
     "description": "Superficie sensible al tacto que detecta el movimiento de los dedos. Es típica de los portátiles.",
     "function": "Sustituye al ratón para mover el cursor y hacer clic o gestos.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "111",
     "letter": "T",
     "name": "TPM",
     "fullName": "Trusted Platform Module",
-    "image": "assets/images/components/tpm.png",
+    "image": "assets/images/components/tpm.webp",
     "description": "Chip de seguridad que guarda claves de cifrado de forma protegida.",
     "function": "Protege la identidad del equipo y habilita funciones como el cifrado de disco y el arranque seguro.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "112",
     "letter": "T",
     "name": "Thunderbolt",
     "fullName": "Thunderbolt",
-    "image": "assets/images/components/thunderbolt.png",
+    "image": "assets/images/components/thunderbolt.webp",
     "description": "Interfaz de Intel y Apple que combina datos, vídeo y energía en un solo conector, ya en formato USB-C.",
     "function": "Conecta monitores, almacenamiento y gráficas externas con muy alta velocidad.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "113",
     "letter": "T",
     "name": "Transistor",
     "fullName": "Transistor",
-    "image": "assets/images/components/transistor.png",
+    "image": "assets/images/components/transistor.webp",
     "description": "Componente semiconductor que actúa como interruptor o amplificador de señales eléctricas.",
     "function": "Es la unidad básica de los circuitos; un procesador contiene miles de millones.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "114",
     "letter": "U",
     "name": "USB",
     "fullName": "Universal Serial Bus",
-    "image": "assets/images/components/usb.png",
+    "image": "assets/images/components/usba.webp",
     "description": "Estándar de conexión para conectar periféricos, con transmisión de datos y de energía.",
     "function": "Conecta teclados, ratones, discos, impresoras y muchos otros dispositivos.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -1861,63 +1256,42 @@
     "letter": "U",
     "name": "UPS",
     "fullName": "Uninterruptible Power Supply",
-    "image": "assets/images/components/ups.png",
+    "image": "assets/images/components/ups.webp",
     "description": "Sistema con batería que mantiene el suministro eléctrico cuando falla la corriente. En español, SAI.",
     "function": "Evita apagados bruscos y protege el equipo de cortes y picos de tensión.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "116",
     "letter": "U",
     "name": "UEFI",
     "fullName": "Unified Extensible Firmware Interface",
-    "image": "assets/images/components/uefi.png",
+    "image": "assets/images/components/uefi.webp",
     "description": "Firmware moderno que sustituye a la BIOS tradicional y se guarda en un chip de la placa base.",
     "function": "Inicializa el hardware y arranca el sistema operativo, con interfaz gráfica y arranque seguro.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "117",
     "letter": "U",
     "name": "USB-C",
     "fullName": "Conector USB Tipo C",
-    "image": "assets/images/components/usb-c.png",
+    "image": "assets/images/components/usbc.webp",
     "description": "Conector pequeño, reversible y simétrico, usado por el estándar USB.",
     "function": "Transmite datos, vídeo y energía, incluso para cargar portátiles.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "118",
     "letter": "U",
     "name": "UART",
     "fullName": "Universal Asynchronous Receiver-Transmitter",
-    "image": "assets/images/components/uart.png",
+    "image": "assets/images/components/uart.webp",
     "description": "Circuito que convierte datos en paralelo a una transmisión serie y a la inversa.",
     "function": "Gestiona la comunicación serie con módems, consolas y microcontroladores.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -1925,18 +1299,12 @@
     "letter": "V",
     "name": "VRAM",
     "fullName": "Video RAM",
-    "image": "assets/images/components/vram.png",
+    "image": "assets/images/components/vram.webp",
     "description": "Memoria dedicada de la tarjeta gráfica.",
     "function": "Almacena texturas, fotogramas y datos gráficos que la GPU necesita en cada momento.",
     "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      },
-      {
-        "label": "VIS · Gráficos",
-        "class": "type_vis"
-      }
+      { "label": "MEM · Memoria", "class": "type_mem" },
+      { "label": "VIS · Gráficos", "class": "type_vis" }
     ]
   },
   {
@@ -1944,48 +1312,32 @@
     "letter": "V",
     "name": "VRM",
     "fullName": "Voltage Regulator Module",
-    "image": "assets/images/components/vrm.png",
+    "image": "assets/images/components/vrm.webp",
     "description": "Circuito de la placa base que ajusta el voltaje que reciben la CPU y otros componentes.",
     "function": "Convierte la tensión de la fuente en la baja y estable que necesita el procesador.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "121",
     "letter": "V",
     "name": "Ventilador",
     "fullName": "Ventilador",
-    "image": "assets/images/components/ventilador.png",
+    "image": "assets/images/components/fan.webp",
     "description": "Dispositivo con aspas que mueve el aire dentro del equipo.",
     "function": "Expulsa el aire caliente y hace circular aire fresco para refrigerar los componentes.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "122",
     "letter": "V",
     "name": "VGA",
     "fullName": "Video Graphics Array",
-    "image": "assets/images/components/vga.png",
+    "image": "assets/images/components/vga.webp",
     "description": "Conector analógico de 15 pines, de color azul, para conectar monitores.",
     "function": "Envía la señal de vídeo analógica del ordenador al monitor o al proyector.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "DIS · Pantalla", "class": "type_dis" }
     ]
   },
   {
@@ -1993,18 +1345,12 @@
     "letter": "V",
     "name": "VR Headset",
     "fullName": "Gafas de realidad virtual",
-    "image": "assets/images/components/vr_headset.png",
+    "image": "assets/images/components/vr_headset.webp",
     "description": "Casco con pantallas y sensores de movimiento que sitúa al usuario en un entorno virtual.",
     "function": "Muestra imágenes en 3D y sigue los movimientos de la cabeza para crear inmersión.",
     "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "DIS · Pantalla", "class": "type_dis" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -2012,33 +1358,22 @@
     "letter": "W",
     "name": "Webcam",
     "fullName": "Cámara web",
-    "image": "assets/images/components/webcam.png",
+    "image": "assets/images/components/webcam.webp",
     "description": "Cámara digital que se integra en el monitor o portátil, o se conecta por USB.",
     "function": "Captura imagen y vídeo para videollamadas, retransmisiones y grabaciones.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "125",
     "letter": "W",
     "name": "Wi-Fi Card",
     "fullName": "Tarjeta Wi-Fi",
-    "image": "assets/images/components/wi-fi_card.png",
+    "image": "assets/images/components/placeholder.webp",
     "description": "Tarjeta o módulo que permite conectarse a redes inalámbricas.",
     "function": "Conecta el ordenador a Internet sin cables mediante un router.",
     "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      },
-      {
-        "label": "EXT · Expansión",
-        "class": "type_ext"
-      }
+      { "label": "NET · Red", "class": "type_net" },
+      { "label": "EXT · Expansión", "class": "type_ext" }
     ]
   },
   {
@@ -2046,93 +1381,62 @@
     "letter": "W",
     "name": "Water Cooling",
     "fullName": "Refrigeración líquida",
-    "image": "assets/images/components/water_cooling.png",
+    "image": "assets/images/components/watercooling.webp",
     "description": "Sistema que enfría los componentes con un líquido que circula por tubos, bloques y un radiador.",
     "function": "Transporta el calor de la CPU o la GPU hasta el radiador para disiparlo.",
-    "types": [
-      {
-        "label": "CLG · Refrigeración",
-        "class": "type_clg"
-      }
-    ]
+    "types": [{ "label": "CLG · Refrigeración", "class": "type_clg" }]
   },
   {
     "id": "127",
     "letter": "W",
     "name": "WWAN",
     "fullName": "Wireless Wide Area Network Module",
-    "image": "assets/images/components/wwan.png",
+    "image": "assets/images/components/wwwan.webp",
     "description": "Módulo de datos móviles, con tarjeta SIM, que incorporan algunos portátiles.",
     "function": "Conecta el equipo a Internet mediante redes 4G o 5G.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "128",
     "letter": "W",
     "name": "WAP",
     "fullName": "Wireless Access Point",
-    "image": "assets/images/components/wap.png",
+    "image": "assets/images/components/wirellesaccespoint.webp",
     "description": "Dispositivo que crea una red Wi-Fi y la conecta a una red por cable.",
     "function": "Amplía la cobertura inalámbrica de una red local.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "129",
     "letter": "X",
     "name": "Xeon",
     "fullName": "Intel Xeon",
-    "image": "assets/images/components/xeon.png",
+    "image": "assets/images/components/xeon.webp",
     "description": "Familia de procesadores de Intel para servidores y estaciones de trabajo.",
     "function": "Ofrece muchos núcleos, memoria ECC y gran fiabilidad para trabajar de forma continua.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "130",
     "letter": "X",
     "name": "XMP",
     "fullName": "Extreme Memory Profile",
-    "image": "assets/images/components/xmp.png",
+    "image": "assets/images/components/xmp.webp",
     "description": "Tecnología de Intel que guarda en la RAM perfiles de velocidad y de voltaje.",
     "function": "Permite activar con un clic frecuencias superiores a las estándar de la memoria.",
-    "types": [
-      {
-        "label": "MEM · Memoria",
-        "class": "type_mem"
-      }
-    ]
+    "types": [{ "label": "MEM · Memoria", "class": "type_mem" }]
   },
   {
     "id": "131",
     "letter": "X",
     "name": "XLR",
     "fullName": "Conector XLR",
-    "image": "assets/images/components/xlr.png",
+    "image": "assets/images/components/xlr.webp",
     "description": "Conector profesional de tres pines con cierre, usado en audio.",
     "function": "Transmite audio balanceado de micrófonos e instrumentos hasta interfaces y mesas.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -2140,48 +1444,32 @@
     "letter": "X",
     "name": "xD-Picture Card",
     "fullName": "xD-Picture Card",
-    "image": "assets/images/components/xd-picture_card.png",
+    "image": "assets/images/components/xd.webp",
     "description": "Formato de tarjeta de memoria usado antiguamente por cámaras Olympus y Fujifilm.",
     "function": "Almacenaba las fotografías de las cámaras compactas hasta su sustitución por las tarjetas SD.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "133",
     "letter": "X",
     "name": "XGA",
     "fullName": "Extended Graphics Array",
-    "image": "assets/images/components/xga.png",
+    "image": "assets/images/components/xga.webp",
     "description": "Estándar de resolución de pantalla de 1024 × 768 píxeles.",
     "function": "Definía la resolución y los colores de los monitores y proyectores de principios de los noventa.",
-    "types": [
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
-    ]
+    "types": [{ "label": "DIS · Pantalla", "class": "type_dis" }]
   },
   {
     "id": "134",
     "letter": "Y",
     "name": "YubiKey",
     "fullName": "YubiKey",
-    "image": "assets/images/components/yubikey.png",
+    "image": "assets/images/components/yubikey.webp",
     "description": "Llave de seguridad física con conector USB o NFC, de la empresa Yubico.",
     "function": "Autentica al usuario en cuentas y equipos con un segundo factor de seguridad.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "I/O · Entrada/Salida", "class": "type_io" }
     ]
   },
   {
@@ -2189,48 +1477,32 @@
     "letter": "Y",
     "name": "Yagi",
     "fullName": "Antena Yagi",
-    "image": "assets/images/components/yagi.png",
+    "image": "assets/images/components/yagi.webp",
     "description": "Antena direccional formada por varios elementos metálicos paralelos.",
     "function": "Concentra la señal en una dirección para ganar alcance en enlaces Wi-Fi y de radio.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   },
   {
     "id": "136",
     "letter": "Y",
     "name": "Y-Cable",
     "fullName": "Cable en Y",
-    "image": "assets/images/components/y-cable.png",
+    "image": "assets/images/components/ysplitter.webp",
     "description": "Cable con un conector en un extremo que se divide en dos en el otro, o a la inversa.",
     "function": "Reparte o une señales y alimentación, por ejemplo para conectar dos dispositivos a un mismo puerto.",
-    "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
-    ]
+    "types": [{ "label": "CON · Conectividad", "class": "type_con" }]
   },
   {
     "id": "137",
     "letter": "Y",
     "name": "Y/C",
     "fullName": "Conector S-Video",
-    "image": "assets/images/components/y_c.png",
+    "image": "assets/images/components/y_c.webp",
     "description": "Conexión analógica de vídeo que separa la luminancia (Y) y la crominancia (C).",
     "function": "Transmite una imagen más nítida que el vídeo compuesto a televisores y capturadoras.",
     "types": [
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      },
-      {
-        "label": "DIS · Pantalla",
-        "class": "type_dis"
-      }
+      { "label": "CON · Conectividad", "class": "type_con" },
+      { "label": "DIS · Pantalla", "class": "type_dis" }
     ]
   },
   {
@@ -2238,48 +1510,32 @@
     "letter": "Y",
     "name": "YMF262",
     "fullName": "Yamaha OPL3",
-    "image": "assets/images/components/ymf262.png",
+    "image": "assets/images/components/ymf262.webp",
     "description": "Chip de sonido de síntesis FM de Yamaha, usado en tarjetas como la Sound Blaster Pro 2.",
     "function": "Generaba la música y los efectos de sonido de muchos juegos de PC de los noventa.",
-    "types": [
-      {
-        "label": "I/O · Entrada/Salida",
-        "class": "type_io"
-      }
-    ]
+    "types": [{ "label": "I/O · Entrada/Salida", "class": "type_io" }]
   },
   {
     "id": "139",
     "letter": "Z",
     "name": "Zip Drive",
     "fullName": "Unidad Zip",
-    "image": "assets/images/components/zip_drive.png",
+    "image": "assets/images/components/zip_drive.webp",
     "description": "Unidad de almacenamiento magnético de Iomega con discos extraíbles de 100 MB, y luego de más capacidad.",
     "function": "Guardaba y transportaba archivos más grandes de los que cabían en un disquete.",
-    "types": [
-      {
-        "label": "STO · Almacenamiento",
-        "class": "type_sto"
-      }
-    ]
+    "types": [{ "label": "STO · Almacenamiento", "class": "type_sto" }]
   },
   {
     "id": "140",
     "letter": "Z",
     "name": "ZIF",
     "fullName": "Zero Insertion Force",
-    "image": "assets/images/components/zif.png",
+    "image": "assets/images/components/zif.webp",
     "description": "Tipo de zócalo con una palanca que libera los contactos antes de insertar el chip.",
     "function": "Permite instalar y retirar el procesador sin hacer fuerza y sin doblar sus pines.",
     "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      },
-      {
-        "label": "CON · Conectividad",
-        "class": "type_con"
-      }
+      { "label": "CPU · Procesamiento", "class": "type_cpu" },
+      { "label": "CON · Conectividad", "class": "type_con" }
     ]
   },
   {
@@ -2287,44 +1543,29 @@
     "letter": "Z",
     "name": "Z80",
     "fullName": "Zilog Z80",
-    "image": "assets/images/components/z80.png",
+    "image": "assets/images/components/z80.webp",
     "description": "Microprocesador de 8 bits de Zilog, lanzado en 1976.",
     "function": "Fue el corazón de ordenadores clásicos como el ZX Spectrum y el Amstrad CPC.",
-    "types": [
-      {
-        "label": "CPU · Procesamiento",
-        "class": "type_cpu"
-      }
-    ]
+    "types": [{ "label": "CPU · Procesamiento", "class": "type_cpu" }]
   },
   {
     "id": "142",
     "letter": "Z",
     "name": "Zener",
     "fullName": "Diodo Zener",
-    "image": "assets/images/components/zener.png",
+    "image": "assets/images/components/zener.webp",
     "description": "Diodo diseñado para conducir en inversa al alcanzar una tensión determinada.",
     "function": "Regula y estabiliza el voltaje en circuitos de alimentación.",
-    "types": [
-      {
-        "label": "PWR · Alimentación",
-        "class": "type_pwr"
-      }
-    ]
+    "types": [{ "label": "PWR · Alimentación", "class": "type_pwr" }]
   },
   {
     "id": "143",
     "letter": "Z",
     "name": "Z-Wave",
     "fullName": "Módulo Z-Wave",
-    "image": "assets/images/components/z-wave.png",
+    "image": "assets/images/components/z_wave.webp",
     "description": "Módulo de comunicación inalámbrica de baja potencia para domótica.",
     "function": "Conecta sensores, interruptores y cerraduras inteligentes con un controlador central.",
-    "types": [
-      {
-        "label": "NET · Red",
-        "class": "type_net"
-      }
-    ]
+    "types": [{ "label": "NET · Red", "class": "type_net" }]
   }
 ]
